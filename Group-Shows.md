@@ -15,6 +15,10 @@ Additionally, only hosts' names are displayed on the show catalog and in KRLX pr
 
 If you are only an **invitee**, you will not be able to do any of the above items. Furthermore, the studio is legally treated as "empty" if no active hosts are operating the radio.
 
+## Priority
+
+Priority is calculated by using the best available attributes out of all confirmed hosts. For more information on the priority system and how it works, see [Priority](https://github.com/krlxfm/website/wiki/Priority).
+
 ## Invite a host to a show
 
 Inviting a host to a show is a straightforward process for both new and pre-existing shows.
@@ -26,7 +30,9 @@ Inviting a host to a show is a straightforward process for both new and pre-exis
 5. If their name and email address appears, click the green "Invite" button. Your new host will automatically receive an invitation within a few moments.
 6. If their name and email address does not appear, enter their **full** email address and click the green "Invite by email" button. Your new host will automatically receive an invitation within a few moments.
 
-## Removing a host from a show
+You will notice that you don't have to enter or verify your host's experience or phone number. Hosts will enter their phone number the first time they create an account, and we automatically manage everyone's XP behind the scenes.
+
+## Remove a host from a show
 
 If you need to remove a host or cancel their invitation, the process is also straightforward.
 
@@ -36,17 +42,23 @@ If you need to remove a host or cancel their invitation, the process is also str
 
 ## Accepting an invitation
 
-Hosts have two ways of accepting an invitation: by email, or online.
+Hosts can accept an invitation either directly from the invitation email, or via My Shows.
 
 Accepting an invitation via email is as simple as clicking the green "Accept Invitation" button in the invitation email, and following the on-screen prompts.
 
-To accept an invitation online, go to "My Shows". There will be a new section labeled "Pending invitations" if you have any outstanding invitations (it will be hidden otherwise). Choose the show you would like to join and follow the on-screen prompts to complete the process.
+To accept an invitation via My Shows:
+
+1. Go to "My Shows".
+2. There will be a new section labeled "Pending invitations" if you have any outstanding invitations (it will be hidden otherwise). Choose the show you would like to join.
+3. Follow the on-screen prompts to complete the process.
 
 ## Troubleshooting
 
 If the host list on your show's review screen doesn't match up with what you think it should, here are some troubleshooting tips:
 
-- **Do you have an extra host?** You can remove them from the application.
+- **Do you have an extra host?** You can [remove them from the application](https://github.com/krlxfm/website/wiki/Group-Shows#remove-a-host-from-a-show).
 - **Are you short a host you think you should have?** Your first step is to check the "Invitees" section.
-  - If they appear as an invitee, it means they have not accepted your invitation yet. You can direct them to check their email or visit My Shows to complete the process.
-  - If they don't appear as either a host or an invitee, you can invite them.
+  - If they appear as an invitee, it means they have not accepted your invitation yet. You can direct them to check their email or visit My Shows to [complete the process](https://github.com/krlxfm/website/wiki/Group-Shows#accepting-an-invitation).
+  - If they don't appear as either a host or an invitee, you can [invite them](https://github.com/krlxfm/website/wiki/Group-Shows#invite-a-host-to-a-show).
+- **Are you not on the list?** You'll need to be on the list to view the application, unless you're on the Board of Directors. If you do have access to an application without being a host, and you don't think you should, please [open a bug report](https://github.com/krlxfm/website/issues/new).
+- **Did you add someone, but your priority didn't change?** Only hosts contribute to the priority of a show. Additionally, if you add a host with equal or lesser priority as you, there won't be any difference in priority. (You should still keep them on if they'll be participating, though!) If you're really concerned with your priority calculation, please send us an email.
