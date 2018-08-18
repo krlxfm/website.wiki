@@ -44,13 +44,25 @@ If you need to remove a host or cancel their invitation, the process is also str
 
 Hosts can accept an invitation either directly from the invitation email, or via My Shows.
 
-Accepting an invitation via email is as simple as clicking the green "Accept Invitation" button in the invitation email, and following the on-screen prompts.
+Accepting an invitation via email is as simple as clicking the "Accept Invitation" button in the invitation email, and following the on-screen prompts.
 
 To accept an invitation via My Shows:
 
 1. Go to "My Shows".
 2. There will be a new section labeled "Pending invitations" if you have any outstanding invitations (it will be hidden otherwise). Choose the show you would like to join.
 3. Follow the on-screen prompts to complete the process.
+
+## Joining a show by Show ID
+
+Some tracks permit DJs to join a show by entering the Show ID. KRLX has enabled this option on all tracks.
+
+If you have not received a direct email invite but know the ID of the show you would like to join, follow these steps:
+
+1. Go to "My Shows".
+2. Click "Join Show" in the upper right corner.
+3. Enter the ID of the show you wish to join and click "Go".
+4. If the entered ID matches, you will be taken to a confirmation screen. Click "Accept Invitation".
+5. You will be added as a host and will be taken to the scheduling page to confirm that everything matches up with your personal schedule. Add any additional conflicts you need, then click "Next" in the bottom right.
 
 ## Troubleshooting
 
