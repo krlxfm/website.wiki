@@ -61,8 +61,9 @@ If you have not received a direct email invite but know the ID of the show you w
 1. Go to "My Shows".
 2. Click "Join Show" in the upper right corner.
 3. Enter the ID of the show you wish to join and click "Go".
-4. If the entered ID matches, you will be taken to a confirmation screen. Click "Accept Invitation".
-5. You will be added as a host and will be taken to the scheduling page to confirm that everything matches up with your personal schedule. Add any additional conflicts you need, then click "Next" in the bottom right.
+4. Follow the remaining prompts to complete the joining process.
+
+If you attempt to join a show that requires an invitation to join, you will be advised to ask a host for an invitation.
 
 ## Troubleshooting
 
