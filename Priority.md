@@ -18,7 +18,7 @@ The Standard track uses order 1000, permitting Priority Boost. Standard shows do
 
 ## Order
 
-Track order is the second sort after "S" Priority Boost requests are taken into consideration. Tracks are sorted in ascending order, with Standard being 1000.
+Track order is the first sort after "S" Priority Boost requests are taken into consideration. Tracks are sorted in ascending order, with Standard being 1000.
 
 The cardinal value of the track order is not important; only what it is relative to the other tracks in use. For instance, KRLX's Featured Shows program uses a track order of 800. Track orders must be an integer, but can be quite some distance apart, to allow for future flexibility of scheduling.
 
@@ -57,7 +57,7 @@ Some examples of priority zones and groups in action:
 
 ## I'm in priority XXX, what will my time be?
 
-Priority corresponds to **where you fit in the queue to get assigned a time**. A priority does NOT correspond to a particular time that you'll get, because the schedule changes wildly from one term to the next. As such, we won't know your specific time range that you could get until the schedule is published.
+Priority corresponds to **where you fit in the queue to get assigned a time**. A priority does NOT correspond to a particular time that you'll get, because the schedule changes wildly from one term to the next. As such, we won't know the specific time range that you could get until the schedule is published.
 
 That being said, over the last few years, some priority zones have gotten good mileage out of specific time ranges:
 
