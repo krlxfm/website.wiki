@@ -1,5 +1,6 @@
 If you'll be working on the Mission Control project, chances are you'll be writing some tests to make sure your changes work as expected.
 We aim to have as much code as possible covered by the Travis tests, with bonus points for Laravel Dusk.
+Pull requests to the master branch have their test coverage checked by Code Climate.
 
 By default, both Travis and Dusk tests use the same database _connection_ as your main instance of Mission Control.
 However, since tests make use of Laravel's `RefreshDatabase` trait, you'll want to create a new database on the same database server.
@@ -17,7 +18,7 @@ The Travis test suite is broken into four groups, each of which is a separate di
 - **API:** Feature/integration testing for the API endpoints.
 - **Permission:** Tests that verify that the permission system is responding correctly. These tests most commonly check for an HTTP 403 response (or lack thereof).
 
-All tests can be run at once with `phpunit`, or can be run as separate suites with the PHPUnit `--testsuite` option.
+All tests can be run at once with `phpunit`, or the `--testsuite` option can be added to run each suite individually.
 
 ## Dusk
 
