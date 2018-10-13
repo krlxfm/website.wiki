@@ -1,4 +1,4 @@
-**Priority Upgrade Certificates** are a tool used to elevate a show's priority above what it would otherwise be. Upgrade certificates are usually issues as a reward for service on the Board of Directors or completing special tasks for the station.
+**Priority Upgrade Certificates**, also known as **Priority Boosts**, are a tool used to elevate a show's priority above what it would otherwise be. Upgrade certificates are usually issued as a reward for service on the Board of Directors or completing special tasks for the station.
 
 ## Types of certificates
 
@@ -16,7 +16,7 @@ One-Zone Upgrades will cause the show to be treated as if it had one more term o
 
 Multiple One-Zone Upgrade Certificates can be applied to a show and their effects are cumulative. Applying four One-Zone Upgrade Certificates to the example show above would cause it to be scheduled in zone C.
 
-One-Zone Upgrade Certificates can be made transferrable or non-transferrable. Regardless of whether or not a certificate is transferrable, it stays on your account until you decide to use it.
+One-Zone Upgrade Certificates can be made transferable or non-transferable.
 
 ### A1 Upgrade
 
@@ -26,7 +26,7 @@ Standard terms of experience and class year are still taken into consideration, 
 
 Shows with an A1 Upgrade applied to them will be scheduled before faculty and staff, as well as shows with an "A0" priority (KRLX uses this for organizations in zone A).
 
-Only one A1 Upgrade Certificate can be applied to a show at a time. A1 Upgrade Certificates are not transferrable and must be used in a specific term.
+Only one A1 Upgrade Certificate can be applied to a show at a time. A1 Upgrade Certificates are not transferable.
 
 ### Board Upgrade
 
@@ -34,4 +34,10 @@ Board Upgrades, formerly known as _Zone S upgrades_, don't make any visible chan
 
 All other variables, including track order, terms, and year, are still considered. However, a Board Upgrade Certificate puts the show into a special group at the very beginning of the priority ordering.
 
-Only one Board Upgrade Certificate can be applied to a show at a time. Board Upgrade Certificates are not transferrable and must be used in a specific term.
+Board members will automatically generate and redeem a Board Upgrade Certificate to the first eligible show that they create or join. (The certificate can then be moved to another show if needed.)
+
+Only one Board Upgrade Certificate can be applied to a show at a time. Board Upgrade Certificates are not transferable.
+
+## Expiration
+
+Upgrade certificates can be designated as _expiring_ or _non-expiring_. Expiring certificates have a term attached to them and can only be used in that designated term. Non-expiring certificates remain on your account until you decide to use them.
