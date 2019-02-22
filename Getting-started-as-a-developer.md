@@ -2,7 +2,7 @@ Want to help out with the project? Curious about where you need to start modifyi
 
 ## The routes file
 
-Assuming you've gotten everything installed correctly, you can run `php artisan route:list` on the command line. This will dump the master route list - it's a tall and wide table, so a wide terminal is extremely helpful.
+Assuming you've gotten everything installed correctly, you can run `php artisan route:list` on the command line. This will print the master route list into your terminal (standard output) - it's a tall and wide table, so a wide terminal is extremely helpful.
 
 Routes are organized alphabetically by their URI and will contain the following columns:
 
